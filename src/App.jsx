@@ -1,3 +1,4 @@
+import SmokeCursor from './components/SmokeCursor'
 import { ThemeProvider } from './context/ThemeContext'
 import { useLenisScroll } from './hooks/useLenisScroll'
 import AnimatedBackground from './components/AnimatedBackground'
@@ -32,6 +33,7 @@ function App() {
           <Footer />
         </div>
         <ThemeCustomizer />
+        <SmokeCursor />
       </div>
     </ThemeProvider>
   )
