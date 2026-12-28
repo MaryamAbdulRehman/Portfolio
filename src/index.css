@@ -28,44 +28,44 @@ html {
 
 body {
   font-family: 'Inter', sans-serif;
-  background: var(--primary, #020817);
+  background: var(--primary, #000);
   color: var(--text, #ffffff);
   overflow-x: hidden;
 }
 
 .glass {
-  background: rgba(7, 17, 31, 0.4);
+  background: rgba(14, 14, 14, 0.4);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid var(--border, rgba(59, 130, 246, 0.1));
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.1));
 }
 
 .glass-card {
-  background: rgba(7, 17, 31, 0.5);
+  background: rgba(14, 14, 14, 0.5);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid var(--border, rgba(59, 130, 246, 0.15));
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.15));
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
 }
 
 .glass-card:hover {
-  border-color: var(--glow, rgba(59, 130, 246, 0.4));
-  box-shadow: 0 0 30px var(--glow, rgba(59, 130, 246, 0.3));
+  border-color: var(--glow, rgba(255, 255, 255, 0.4));
+  box-shadow: 0 0 30px var(--glow, rgba(255, 255, 255, 0.3));
 }
 
 .glow-button {
-  background: linear-gradient(135deg, var(--accent-blue, #3B82F6), var(--accent-cyan, #06B6D4));
-  box-shadow: 0 0 20px var(--glow, rgba(59, 130, 246, 0.5));
+  background: linear-gradient(135deg, var(--accent-blue, #404040), var(--accent-cyan, #a3a3a3));
+  box-shadow: 0 0 20px var(--glow, rgba(255, 255, 255, 0.5));
   transition: all 0.3s ease;
 }
 
 .glow-button:hover {
-  box-shadow: 0 0 40px var(--glow, rgba(59, 130, 246, 0.8));
+  box-shadow: 0 0 40px var(--glow, rgba(255, 255, 255, 0.8));
   transform: translateY(-2px);
 }
 
 .text-gradient {
-  background: linear-gradient(135deg, var(--accent-blue, #3B82F6), var(--accent-cyan, #06B6D4));
+  background: linear-gradient(135deg, var(--accent-blue, #404040), var(--accent-cyan, #a3a3a3));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -82,10 +82,10 @@ body {
 
 @keyframes pulse-glow {
   0%, 100% {
-    box-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
   }
   50% {
-    box-shadow: 0 0 40px rgba(59, 130, 246, 0.8);
+    box-shadow: 0 0 40px rgba(255, 255, 255, 0.8);
   }
 }
 
@@ -115,11 +115,11 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #020817;
+  background: #000;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #3B82F6;
+  background: #404040;
   border-radius: 4px;
 }
 
@@ -141,3 +141,32 @@ body {
     font-size: 12px;
   }
 }
+
+/* Black monochrome theme */
+:root {
+  --primary: #000; --secondary: #0a0a0a;
+  --accent-blue: #d4d4d4; --accent-cyan: #a3a3a3; --accent-purple: #737373;
+  --text: #fff; --text-muted: #a3a3a3;
+  --border: rgba(255,255,255,0.12); --glow: rgba(255,255,255,0.3);
+}
+.glass-card { box-shadow: none; }
+.glass-card:hover { box-shadow: none; }
+.text-gradient { background: none; color: #fff; -webkit-text-fill-color: #fff; }
+.glow-button, .glow-button:hover { background: #fff; color: #000 !important; box-shadow: none; }
+[class*="bg-gradient"][class*="text-white"] { background-image: none; background-color: #262626; }
+
+/* Light and dark values. Light colours yahan change karein. */
+:root { --fg: 255 255 255; --surface: 10 10 10; --n200: #e5e5e5; --n400: #a3a3a3; --n700: #404040; --n800: #262626; }
+:root.light {
+  --fg: 23 23 23; --surface: 255 255 255;
+  --n200: #262626; --n400: #525252; --n700: #d4d4d4; --n800: #e5e5e5;
+  --primary: #faf9f6; --secondary: #fff;
+  --accent-blue: #262626; --accent-cyan: #525252; --accent-purple: #737373;
+  --text: #171717; --text-muted: #525252; --border: rgba(0,0,0,0.12);
+}
+body { background: var(--primary); color: var(--text); }
+.glow-button, .glow-button:hover { background: rgb(var(--fg)); color: var(--primary) !important; }
+[class*="bg-gradient"][class*="text-white"] { background-color: rgb(var(--fg) / 0.12); }
+.light .glass, .light .glass-card { background: #fff; border-color: rgba(0,0,0,0.1); }
+.light .text-gradient { color: #171717; -webkit-text-fill-color: #171717; }
+.light .smoke { filter: invert(1); mix-blend-mode: normal !important; }
