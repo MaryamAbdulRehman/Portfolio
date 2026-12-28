@@ -7,12 +7,12 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: '#020817',
-        secondary: '#07111f',
+        white: 'rgb(var(--fg) / <alpha-value>)', secondary: 'rgb(var(--surface) / <alpha-value>)', neutral: { 200: 'var(--n200)', 400: 'var(--n400)', 700: 'var(--n700)', 800: 'var(--n800)' }, gray: { 300: 'var(--n200)', 400: 'var(--n400)', 700: 'var(--n700)', 800: 'var(--n800)' },
+        primary: 'var(--primary)',
         accent: {
-          blue: '#3B82F6',
-          cyan: '#06B6D4',
-          purple: '#8B5CF6',
+          blue: 'var(--accent-blue)',
+          cyan: 'var(--accent-cyan)',
+          purple: 'var(--accent-purple)',
         },
       },
       fontFamily: {
@@ -22,8 +22,8 @@ export default {
         'container': '1400px',
       },
       boxShadow: {
-        'glow': '0 0 20px rgba(59, 130, 246, 0.5)',
-        'glow-lg': '0 0 40px rgba(59, 130, 246, 0.6)',
+        'glow': 'none',
+        'glow-lg': 'none',
         'glass': '0 8px 32px rgba(0, 0, 0, 0.3)',
       },
     },
