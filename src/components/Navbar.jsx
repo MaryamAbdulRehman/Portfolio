@@ -1,3 +1,4 @@
+import ThemeToggle from './ThemeToggle'
 import { useState, useEffect } from 'react'
 import { motion } from 'framer-motion'
 
@@ -38,10 +39,10 @@ const Navbar = () => {
   const navLinks = [
     { name: 'Home', href: '#home' },
     { name: 'About', href: '#about' },
-    { name: 'Skills', href: '#skills' },
     { name: 'Experience', href: '#experience' },
     { name: 'Projects', href: '#projects' },
-    { name: 'Services', href: '#services' },
+    { name: 'Skills', href: '#skills' },
+    { name: 'Certifications', href: '#certifications' },
     { name: 'Contact', href: '#contact' },
   ]
 
@@ -118,18 +119,21 @@ const Navbar = () => {
           })}
         </div>
 
+        <div className="flex items-center gap-3">
+        <ThemeToggle />
         {/* CTA Button */}
         <motion.button
           className="glow-button px-6 py-2.5 rounded-full text-white font-semibold text-sm whitespace-nowrap"
           whileHover={{
             scale: 1.05,
-            boxShadow: '0 0 40px rgba(59, 130, 246, 0.8)',
+            boxShadow: '0 0 40px rgba(255,255,255, 0.8)',
           }}
           whileTap={{ scale: 0.95 }}
           onClick={(e) => handleClick(e, '#contact')}
         >
           Let's Talk
         </motion.button>
+        </div>
       </div>
     </motion.nav>
   )

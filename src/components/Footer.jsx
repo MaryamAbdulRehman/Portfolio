@@ -3,8 +3,8 @@ import { FaLinkedin, FaGithub } from 'react-icons/fa'
 
 const Footer = () => {
   const socialLinks = [
-    { icon: FaLinkedin, url: 'https://www.linkedin.com/' },
-    { icon: FaGithub, url: 'https://github.com/' },
+    { icon: FaLinkedin, url: 'https://www.linkedin.com/in/maryam-abdul-rehman-1a6709302' },
+    { icon: FaGithub, url: 'https://github.com/MaryamAbdulRehman' },
   ]
 
   return (

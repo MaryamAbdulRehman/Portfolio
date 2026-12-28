@@ -78,6 +78,7 @@ const SmokeCursor = () => {
     <canvas
       ref={ref}
       aria-hidden="true"
+      className="smoke"
       style={{ position: 'fixed', inset: 0, pointerEvents: 'none', zIndex: 100, mixBlendMode: 'screen' }}
     />
   )

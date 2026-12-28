@@ -25,7 +25,7 @@ const AnimatedBackground = () => {
       <div
         className="absolute top-[-10%] left-[-5%] w-[400px] h-[400px] rounded-full"
         style={{
-          background: 'radial-gradient(circle, rgba(59,130,246,0.12) 0%, transparent 70%)',
+          background: 'radial-gradient(circle, rgba(255,255,255,0.12) 0%, transparent 70%)',
           filter: 'blur(40px)',
         }}
       />
