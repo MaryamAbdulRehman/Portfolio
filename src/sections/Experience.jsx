@@ -1,46 +1,7 @@
 import { motion } from "framer-motion";
 
 const Experience = () => {
-  const experiences = [
-    {
-      title: "Flutter Developer Intern",
-      company: "Devmind (Remote)",
-      date: "2025",
-      responsibilities: [
-        "Developed and maintained cross-platform mobile applications using Flutter and Dart",
-        "Integrated RESTful APIs and third-party packages to enhance app functionality",
-        "Collaborated with a remote team using Agile methodologies",
-        "Implemented new features, fixed bugs, and optimized code for better readability and performance",
-      ],
-      technologies: [
-        "Flutter",
-        "Dart",
-        "RESTful APIs",
-        "Git",
-        "Agile",
-        "Third-party Packages",
-      ],
-    },
-    {
-      title: "AI Engineer Intern",
-      company: "NACTA HQ",
-      date: "2026",
-      responsibilities: [
-        "Assisted in developing and fine-tuning machine learning models for real-world applications",
-        "Worked with Python, TensorFlow/PyTorch, and data preprocessing pipelines",
-        "Collaborated with the AI team on research, experimentation, and model evaluation",
-        "Contributed to building intelligent features and improving model performance",
-      ],
-      technologies: [
-        "Python",
-        "Machine Learning",
-        "TensorFlow",
-        "PyTorch",
-        "Data Analysis",
-        "Git",
-      ],
-    },
-  ];
+  const experiences = [{"title": "Research Analyst Intern, Adversarial Research & Responsible AI", "company": "NIFTAC, Islamabad", "date": "Sep 2026 – Present", "responsibilities": ["Focusing on Adversarial Research and Responsible AI", "Researching AI-related risks, vulnerabilities and potential misuse, with a focus on AI safety"], "technologies": ["Responsible AI", "AI Safety"]}, {"title": "Software Engineering Intern", "company": "Devmind (Remote)", "date": "Jun 2026 – Aug 2026", "responsibilities": ["Contributed to cross-platform app development with Flutter and Dart in a remote Agile team", "Assisted senior developers with REST API integration and UI bug fixes"], "technologies": ["Flutter", "Dart", "REST APIs", "Git"]}, {"title": "Flutter Developer Intern", "company": "Askari Bank Limited", "date": "Jul 2024 – Sep 2024", "responsibilities": ["Gained practical exposure to banking operations while contributing to a Flutter app task", "Supported app interface development with Flutter and Dart"], "technologies": ["Flutter", "Dart"]}];
 
   const education = {
     degree: "BS Software Engineering",
@@ -105,7 +66,7 @@ const Experience = () => {
                       className="glass-card p-6 lg:p-8 rounded-2xl"
                       whileHover={{
                         scale: 1.02,
-                        boxShadow: "0 0 30px rgba(59, 130, 246, 0.2)",
+                        boxShadow: "0 0 30px rgba(255,255,255, 0.2)",
                       }}
                     >
                       <span className="inline-block px-3 py-1 rounded-full text-xs font-medium bg-accent-blue/20 text-accent-blue mb-3">
@@ -167,7 +128,7 @@ const Experience = () => {
                   className="glass-card p-6 lg:p-8 rounded-2xl"
                   whileHover={{
                     scale: 1.02,
-                    boxShadow: "0 0 30px rgba(6, 182, 212, 0.2)",
+                    boxShadow: "0 0 30px rgba(255,255,255, 0.2)",
                   }}
                 >
                   <span className="inline-block px-3 py-1 rounded-full text-xs font-medium bg-accent-cyan/20 text-accent-cyan mb-3">
@@ -180,8 +141,7 @@ const Experience = () => {
                     {education.school}
                   </p>
                   <p className="text-gray-400 text-sm">
-                    Currently pursuing Bachelor of Science in Software
-                    Engineering. Expected graduation 2026.
+                    Coursework: AI, Machine Learning, Deep Learning, Data Structures & Algorithms, Database Systems, Software Engineering.
                   </p>
                 </motion.div>
               </div>

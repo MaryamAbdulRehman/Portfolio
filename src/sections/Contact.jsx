@@ -78,12 +78,10 @@ const Contact = () => {
           >
             <div>
               <h3 className="text-3xl lg:text-4xl font-bold text-white mb-4">
-                Let's Build Mobile Apps
+                Let's Build With AI
               </h3>
               <p className="text-gray-400 text-lg leading-relaxed">
-                Open to Flutter developer roles and collaborations — especially
-                cross-platform mobile apps, full-stack solutions with .NET
-                backends, and innovative UI/UX experiences.
+                Open to full-time opportunities in Artificial Intelligence and Machine Learning.
               </p>
             </div>
 
@@ -106,7 +104,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="text-gray-400 text-sm">Phone</p>
-                  <p className="text-white font-medium">03707746367</p>
+                  <p className="text-white font-medium">03122573329</p>
                 </div>
               </div>
 
@@ -154,7 +152,7 @@ const Contact = () => {
             >
               <div className="w-3 h-3 rounded-full bg-green-500 animate-pulse" />
               <span className="text-green-400 font-medium">
-                Open to Flutter Developer roles
+                Open to AI / ML roles
               </span>
             </motion.div>
           </motion.div>

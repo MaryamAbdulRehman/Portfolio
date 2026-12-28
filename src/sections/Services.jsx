@@ -59,7 +59,7 @@ const Services = () => {
               transition={{ delay: index * 0.1, duration: 0.6 }}
               whileHover={{
                 scale: 1.05,
-                boxShadow: '0 0 50px rgba(59, 130, 246, 0.3)',
+                boxShadow: '0 0 50px rgba(255,255,255, 0.3)',
               }}
             >
               <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-accent-blue/20 to-accent-cyan/20 flex items-center justify-center mb-6 group-hover:from-accent-blue/30 group-hover:to-accent-cyan/30 transition-all duration-300">

@@ -3,42 +3,13 @@ import { FaMobile, FaCode, FaDatabase, FaLaptopCode } from 'react-icons/fa'
 
 const About = () => {
   const cards = [
-    {
-      title: 'Flutter & Dart',
-      icon: FaMobile,
-      description: 'Building polished cross-platform mobile apps with Flutter, Dart, Provider, and BLoC basics',
-    },
-    {
-      title: '.NET Backend',
-      icon: FaCode,
-      description: 'ASP.NET Core Web APIs, Entity Framework Core, JWT authentication, and secure REST services',
-    },
-    {
-      title: 'Python & ML',
-      icon: FaDatabase,
-      description: 'Flask microservices, scikit-learn models, and intelligent features like automated categorization',
-    },
-    {
-      title: 'Full-Stack Apps',
-      icon: FaLaptopCode,
-      description: 'End-to-end solutions connecting Flutter clients to .NET and Python backends with clean architecture',
-    },
+    { title: "NLP", icon: FaMobile, description: "Text classification, sentiment analysis and NER with Hugging Face, spaCy and NLTK" },
+    { title: "LLMs & RAG", icon: FaCode, description: "Retrieval-Augmented Generation with LangChain, OpenAI API and FAISS" },
+    { title: "Machine Learning", icon: FaDatabase, description: "Model training and evaluation with scikit-learn, TensorFlow, Keras and PyTorch" },
+    { title: "Intelligence Analysis", icon: FaLaptopCode, description: "OSINT, GEOINT, SOCMINT and NLP-based text analysis" },
   ]
 
-  const techTags = [
-    'Flutter',
-    'Dart',
-    'Provider',
-    'Firebase',
-    'ASP.NET Core',
-    'Entity Framework',
-    'JWT',
-    'Python',
-    'Flask',
-    'scikit-learn',
-    'SQLite',
-    'Git',
-  ]
+  const techTags = ["Python", "scikit-learn", "TensorFlow", "PyTorch", "Hugging Face", "LangChain", "FAISS", "Streamlit", "FastAPI", "C#", ".NET", "Flutter"]
 
   return (
     <section id="about" className="py-20 lg:py-32 px-6 lg:px-8">
@@ -50,9 +21,9 @@ const About = () => {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          Building Cross-Platform Apps,
+          Building Practical AI,
           <br />
-          <span className="text-gradient">One Feature at a Time</span>
+          <span className="text-gradient">One Model at a Time</span>
         </motion.h2>
 
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-start">
@@ -64,16 +35,11 @@ const About = () => {
             transition={{ duration: 0.6 }}
           >
             <p className="text-gray-300 text-base lg:text-lg leading-relaxed">
-              I'm a Flutter Developer with hands-on experience building 6+ cross-platform mobile applications.
-              Proficient in Dart, state management (setState, Provider), RESTful API integration, asynchronous
-              programming, Firebase, and third-party package management.
+              I'm a BS Software Engineering graduate with hands-on experience in machine learning, deep learning and NLP. I've built end-to-end AI projects covering text classification, sentiment analysis and RAG.
             </p>
 
             <p className="text-gray-400 text-base lg:text-lg leading-relaxed">
-              Additionally skilled in backend development using .NET (ASP.NET Core, Entity Framework) and Python
-              (Flask, ML). Currently completing a BS in Software Engineering (graduating 2026) and seeking a
-              Flutter developer role to build innovative, high-quality mobile solutions with a strong focus on
-              user-centric design and smooth UI/UX.
+              I'm currently gaining industry experience at NIFTAC in Adversarial Research and Responsible AI, and I'm open to full-time roles in AI and machine learning.
             </p>
 
             <div className="flex flex-wrap gap-3 pt-4">
@@ -87,8 +53,8 @@ const About = () => {
                   transition={{ delay: index * 0.05 }}
                   whileHover={{
                     scale: 1.05,
-                    borderColor: 'rgba(59, 130, 246, 0.5)',
-                    boxShadow: '0 0 15px rgba(59, 130, 246, 0.3)',
+                    borderColor: 'rgba(255,255,255, 0.5)',
+                    boxShadow: '0 0 15px rgba(255,255,255, 0.3)',
                   }}
                 >
                   {tag}
@@ -108,7 +74,7 @@ const About = () => {
                 transition={{ delay: index * 0.1, duration: 0.5 }}
                 whileHover={{
                   scale: 1.05,
-                  boxShadow: '0 0 40px rgba(59, 130, 246, 0.3)',
+                  boxShadow: '0 0 40px rgba(255,255,255, 0.3)',
                 }}
               >
                 <div className="w-12 h-12 lg:w-14 lg:h-14 rounded-xl bg-accent-blue/10 flex items-center justify-center mb-4 group-hover:bg-accent-blue/20 transition-colors">
